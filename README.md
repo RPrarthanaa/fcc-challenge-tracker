@@ -53,10 +53,3 @@ This is a full-stack project: a React frontend, a Node.js and Express REST API, 
 | Backend (API) | [Render](https://render.com/) |
 | Database | [Aiven](https://aiven.io/) (managed MySQL) |
 
-
-## 👩‍💻 Author
-
-**R Prarthanaa**
-GitHub: [@RPrarthanaa](https://github.com/RPrarthanaa)
-
----
